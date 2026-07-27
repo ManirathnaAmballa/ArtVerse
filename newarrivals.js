@@ -1007,3 +1007,17 @@ function addWishlist(id){
     alert("❤️ Added to Wishlist");
 
 }
+function buyNow(id){
+
+    let product = newArrivals.find(
+        item => item.id === id
+    );
+
+    localStorage.setItem(
+        "buyNowProduct",
+        JSON.stringify(product)
+    );
+
+    window.location.href="checkout.html";
+
+}

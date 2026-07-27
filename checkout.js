@@ -1,7 +1,19 @@
 // ================= CART LOAD =================
 
-let cart = JSON.parse(localStorage.getItem("cart")) || [];
+let buyNowProduct = JSON.parse(localStorage.getItem("buyNowProduct"));
 
+let cart = [];
+
+if(buyNowProduct){
+
+    cart = [buyNowProduct];
+
+}
+else{
+
+    cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+}
 let cartItems = document.getElementById("cartItems");
 let subtotalBox = document.getElementById("subtotal");
 let totalBox = document.getElementById("total");
