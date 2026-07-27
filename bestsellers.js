@@ -770,19 +770,39 @@ function viewProduct(id){
 
 }
 
-
 function buyNow(id){
 
-    let product = selectedProducts.find(
-        item => item.id === id
-    );
+    let product = null;
 
-    localStorage.setItem(
-        "buyNowProduct",
-        JSON.stringify(product)
-    );
 
-    window.location.href="checkout.html";
+    Object.values(bestSellers).forEach(category=>{
+
+        let found = category.find(
+            item => item.id === id
+        );
+
+
+        if(found){
+            product = found;
+        }
+
+    });
+
+
+    if(product){
+
+        localStorage.setItem(
+            "buyNowProduct",
+            JSON.stringify({
+                ...product,
+                quantity:1
+            })
+        );
+
+
+        window.location.href="checkout.html";
+
+    }
 
 }
 

@@ -1,13 +1,4 @@
 
-
-
-
-
-
-
-
-
-
 let cart = JSON.parse(localStorage.getItem("cart")) || [];
 
 let cartItems = document.getElementById("cartItems");
@@ -66,11 +57,13 @@ function displayCart(){
 
 
     cart.forEach((product,index)=>{
-
-  let price = Number(
+        
+        let price = Number(
     String(product.price)
     .replace(/[₹,]/g,"")
 );
+
+
 
 
 
@@ -223,12 +216,14 @@ function updateNavbarCart(){
 }
 
 
+if(document.getElementById("cartItems")){
+    displayCart();
+}
 
 
 
 
 
-displayCart();
 
 function addToCart(id){
 
@@ -323,34 +318,7 @@ function addToCart(id){
 }
 
 
-function buyNow(id){
 
- let product = allProducts.find(
-    product => product.id == id
-);
-
-
-    if(product){
-
-        let buyProduct = [
-            {
-                ...product,
-                quantity:1
-            }
-        ];
-
-
-        localStorage.setItem(
-            "cart",
-            JSON.stringify(buyProduct)
-        );
-
-
-        window.location.href="checkout.html";
-
-    }
-
-}
 function addToWishlist(id){
 
     let product;

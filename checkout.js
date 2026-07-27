@@ -47,17 +47,16 @@ subtotal += price * qty;
 
     <div class="product">
 
-        <span>
-            ${item.name}
-            <br>
-            Qty : ${item.quantity}
-        </span>
+<span>
+    ${item.name}
+    <br>
+    Qty : ${qty}
+</span>
 
 
-        <span>
-            ₹${price * item.quantity}
-        </span>
-
+<span>
+    ₹${price * qty}
+</span>
 
     </div>
 

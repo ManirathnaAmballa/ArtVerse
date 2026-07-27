@@ -852,7 +852,7 @@ ${product.discount}
 
 
 
-<button onclick="addCart(${product.id})">
+<button onclick="addToCart(${product.id})">
 
 🛒 Add Cart
 
@@ -892,21 +892,6 @@ function viewProduct(id){
 
 }
 
-
-function buyNow(id){
-
-    let product = newArrivals.find(
-        item => item.id === id
-    );
-
-    localStorage.setItem(
-        "buyNowProduct",
-        JSON.stringify(product)
-    );
-
-    window.location.href="checkout.html";
-
-}
 // ================= GET PRODUCT =================
 
 function getArrivalProductById(id){
@@ -923,47 +908,7 @@ function getArrivalProductById(id){
 
 // ================= ADD CART =================
 
-function addCart(id){
 
-    let product = getArrivalProductById(id);
-
-    if(!product) return;
-
-
-    let cart = JSON.parse(
-        localStorage.getItem("cart")
-    ) || [];
-
-
-    let existing = cart.find(
-        item => item.id === id
-    );
-
-
-    if(existing){
-
-        existing.quantity++;
-
-    }
-    else{
-
-        cart.push({
-            ...product,
-            quantity:1
-        });
-
-    }
-
-
-    localStorage.setItem(
-        "cart",
-        JSON.stringify(cart)
-    );
-
-
-    alert("🛒 Product Added to Cart");
-
-}
 
 
 
@@ -1013,11 +958,13 @@ function buyNow(id){
         item => item.id === id
     );
 
-    localStorage.setItem(
-        "buyNowProduct",
-        JSON.stringify(product)
-    );
-
+localStorage.setItem(
+    "buyNowProduct",
+    JSON.stringify({
+        ...product,
+        quantity:1
+    })
+);
     window.location.href="checkout.html";
 
 }
