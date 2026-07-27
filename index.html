@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtVerse | Online Art Gallery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <script>
+
+let loggedStatus = localStorage.getItem("loggedIn");
+
+if(loggedStatus !== "true"){
+
+    window.location.href = "login.html";
+
+}
+
+</script>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>ArtVerse</h1>
+            </div>
+            <div class="search-bar">
+                <input type="text" id="searchInput" onkeyup="showSuggestions()" placeholder="Search Products">
+                <div id="suggestionBox"></div>
+                <button onclick="searchProduct()">Search</button>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="artists.html">Artists</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+                <a href="wishlist.html">Wishlist</a>
+                <a href="order-history.html">Orders</a>
+                <a href="cart.html">Cart(<span id="cartCount">0</span>)</a>
+                <span id="userSection">
+                    <a href="login.html" id="loginLink">Login</a>
+    <a href="register.html" id="registerLink">Register</a>
+</span>
+</div>
+        </nav>
+    </header>
+    <section class="hero">
+        <img src="images/hero.jpg" alt="Hero Image">
+        <div class="hero-content">
+            <h1>Discover Unique Artworks</h1>
+            <p>
+                Buy and sell original paintings, sketches, digital art,
+                and handmade creations from talented artists around the world.</p>
+            <button onclick="window.location.href='#categories'">
+    Explore Collection
+</button>
+        </div>
+    </section>
+    <section class="categories" id="categories">
+    <h2>Shop by Category</h2>
+    <div class="category-container">
+        <div class="category-card" onclick="openCategory('Wall Art')">
+            <img src="images/wall1.jpg">
+            <h3>Wall Art</h3>
+        </div>
+        <div class="category-card" onclick="openCategory('Jewellery')">
+            <img src="images/jewellery1.jpg">
+            <h3>Jewellery</h3>
+        </div>
+        <div class="category-card" onclick="openCategory('Home Decor')">
+            <img src="images/decor1.jpg">
+            <h3>Home Decor</h3>
+        </div>
+        <div class="category-card" onclick="openCategory('Fashion')">
+            <img src="images/cloth1.jpg">
+            <h3>Fashion</h3>
+        </div>
+        <div class="category-card" onclick="openCategory('Handmade Bags')">
+            <img src="images/bag5.jpg">
+            <h3>Handmade Bags</h3>
+        </div>
+         <div class="category-card" onclick="openCategory('Gift Items')">
+            <img src="images/gift1.jpg">
+            <h3>Gift Items</h3>
+        </div>
+ </div>
+</section>
+<section class="new-arrivals">
+<h2>New Arrivals</h2>
+<div class="arrival-container">
+<div class="arrival-card" onclick="window.location.href='newarrivals.html?category=fashion'">
+<h3>Latest Fashion Wear</h3>
+<img src="images/cloth2.jpg">
+</div>
+<div class="arrival-card" onclick="window.location.href='newarrivals.html?category=handbags'">
+<h3>Handmade Bags</h3>
+<img src="images/bag2.jpg">
+</div>
+<div class="arrival-card" onclick="window.location.href='newarrivals.html?category=gifts'">
+<h3>Customized Gifts</h3>
+<img src="images/gift2.jpg">
+</div>
+<div class="arrival-card" onclick="window.location.href='newarrivals.html?category=walldecor'">
+<h3>Modern Wall Decor</h3>
+<img src="images/wall1.jpg">
+</div>
+</div>
+</section>
+</section>
+  <section class="best-sellers">
+<h2>Best Sellers</h2>
+<div class="seller-container">
+<div class="seller-card" onclick="openBestSeller('Phones')">
+<h3>Smartphones</h3>
+<img src="images/mobile1.jpg">
+</div>
+<div class="seller-card" onclick="openBestSeller('Books')">
+<h3>Books</h3>
+<img src="images/book1.jpg">
+</div>
+<div class="seller-card" onclick="openBestSeller('SmartWatch')">
+<h3>Smart Watch</h3>
+<img src="images/watch1.jpg">
+</div>
+<div class="seller-card" onclick="openBestSeller('Earbuds')">
+<h3>Wireless Earbuds</h3>
+<img src="images/earbuds1.jpg">
+</div>
+</div>
+</section>
+ <section class="reviews">
+         <h2>Customer Reviews</h2>
+        <div class="review-container">
+            <div class="review-card">
+                <h3>Priya</h3>
+                <p>⭐⭐⭐⭐⭐</p>
+                 <p> Beautiful products and amazing quality. Loved the design!</p>
+            </div>
+            <div class="review-card">
+                <h3>Rahul</h3>
+                <p>⭐⭐⭐⭐ </p>
+                <p>Fast delivery and good customer service. Highly recommended.</p>
+            </div>
+            <div class="review-card">
+                <h3>Ananya</h3>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p>Very unique collections. The products are worth the price.</p>
+            </div>
+        </div>
+    </section>
+    <section class="about" id="about">
+        <div class="about-content">
+            <h2>About Us</h2>
+            <p>
+                Welcome to ArtVerse, a creative marketplace where you can discover
+                unique handmade products, fashion items, artworks, and amazing
+                collections from talented creators.
+            </p>
+            <p>
+                We focus on quality, creativity, and customer satisfaction by
+                bringing beautiful products at affordable prices.
+            </p>
+        </div>
+    </section>
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+         <div class="contact-container">
+            <div class="contact-info">
+                <h3>Get In Touch</h3>
+                <p>📧 Email: support@artverse.com</p>
+                 <p>📞 Phone: +91 98765 43210</p>
+                <p>📍 Location: India</p>
+            </div>
+            <div class="contact-form">
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Your Email">
+                <textarea placeholder="Your Message"></textarea>
+                <button>Send Message</button>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-box">
+                <h3>ArtVerse </h3>
+                <p>
+                    Discover unique products, handmade collections,
+                    and amazing shopping experiences.
+                </p>
+            </div>
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <p>Home</p>
+                <p>Categories</p>
+                <p> Products</p>
+                <p>Contact</p>
+            </div>
+            <div class="footer-box">
+                <h3>Follow Us</h3>
+                <p>Instagram</p>
+                <p>Facebook</p>
+                <p>Twitter</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 ArtVerse. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+<script src="bestsellers.js"></script>
+<script src="newarrivals.js"></script>
+<script src="index.js"></script>
+
+<script>
+
+function openCategory(category){
+
+    window.location.href =
+    "categoryproducts.html?category=" + encodeURIComponent(category);
+
+}
+
+
+function openBestSeller(category){
+
+    window.location.href =
+    "bestsellers.html?category=" + encodeURIComponent(category);
+
+}
+
+</script>
+
+
+
+
+
+
+
+
+</body>
+
+</html>

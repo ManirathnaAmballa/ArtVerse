@@ -1,0 +1,252 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(
+        135deg,
+        #fce4ec,
+        #f3e5f5,
+        #e3f2fd
+    );
+
+    min-height:100vh;
+
+    padding:40px 8%;
+
+}
+
+
+
+/* Heading */
+
+.wishlist-section h1{
+
+    text-align:center;
+
+    font-size:38px;
+
+    color:#6a1b9a;
+
+    margin-bottom:40px;
+
+}
+
+
+
+/* Wishlist Container */
+
+#wishlistContainer{
+
+    display:grid;
+
+    grid-template-columns:repeat(4, minmax(220px,1fr));
+
+    gap:25px;
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+
+
+/* Card */
+
+.wishlist-card{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.12);
+
+    transition:0.3s;
+
+    min-height:350px;
+
+}
+
+
+
+.wishlist-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 12px 25px rgba(0,0,0,0.2);
+
+}
+
+
+
+/* Image */
+
+.wishlist-card img{
+
+    width:100%;
+
+    height:180px;
+
+    object-fit:contain;
+
+    border-radius:12px;
+
+    margin-bottom:15px;
+
+}
+
+
+
+/* Product Name */
+
+.wishlist-card h3{
+
+    font-size:20px;
+
+    color:#333;
+
+    margin-bottom:10px;
+
+}
+
+
+
+/* Price */
+
+.wishlist-card p{
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    color:#e67e22;
+
+    margin-bottom:15px;
+
+}
+
+
+
+/* Buttons */
+
+
+  /* Buttons */
+
+.wishlist-card button{
+
+    width:100%;
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:10px;
+
+    color:white;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    margin-top:8px;
+
+    transition:0.3s;
+
+}
+
+
+/* Add To Cart Button */
+
+.wishlist-card button:first-of-type{
+
+    background:#3498db;
+
+}
+
+
+.wishlist-card button:first-of-type:hover{
+
+    background:#1f618d;
+
+}
+
+
+
+/* Remove Button */
+
+.wishlist-card button:last-of-type{
+
+    background:#e91e63;
+
+}
+
+
+.wishlist-card button:last-of-type:hover{
+
+    background:#ad1457;
+
+}
+  
+
+
+
+/* Empty Wishlist */
+
+.empty-wishlist{
+
+    text-align:center;
+
+    font-size:22px;
+
+    color:#555;
+
+    margin-top:50px;
+
+}
+
+
+
+/* Responsive */
+
+@media(max-width:1000px){
+
+    #wishlistContainer{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+
+
+@media(max-width:600px){
+
+    #wishlistContainer{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .wishlist-section h1{
+
+        font-size:30px;
+
+    }
+
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<title>Order History</title>
+
+<link rel="stylesheet" href="order-history.css">
+
+</head>
+
+<body>
+    <body>
+
+<script>
+
+let loggedIn = localStorage.getItem("loggedIn");
+
+if(loggedIn !== "true"){
+
+    window.location.href = "login.html";
+
+}
+
+</script>
+
+
+<div class="history-container">
+
+<h1>📦 My Orders</h1>
+
+
+<div id="ordersList"></div>
+
+
+</div>
+
+
+<script src="order-history.js"></script>
+
+</body>
+
+</html>

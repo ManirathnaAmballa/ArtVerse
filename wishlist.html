@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Wishlist</title>
+    <link rel="stylesheet" href="wishlist.css">
+</head>
+
+<body>
+    <script>
+
+let loggedIn = localStorage.getItem("loggedIn");
+
+if(loggedIn !== "true"){
+
+    window.location.href = "login.html";
+
+}
+
+</script>
+
+<section class="wishlist-section"></section>
+
+    <h1>My Wishlist ❤️</h1>
+
+   <div id="wishlistContainer"></div>
+
+</section>
+
+<script src="wishlist.js"></script>
+
+</body>
+</html>

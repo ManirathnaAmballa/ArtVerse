@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>ArtVerse Product Details</title>
+
+<link rel="stylesheet" href="product.css">
+
+</head>
+
+
+<body>
+
+
+<section class="product-details">
+
+
+    <div class="product-image">
+
+        <img id="productImage" src="" alt="Product">
+
+    </div>
+
+
+
+
+    <div class="product-info">
+
+
+        <h1 id="productName"></h1>
+
+
+        <h2 id="productPrice"></h2>
+
+
+        <div id="productRating"></div>
+
+
+        <p id="productDescription"></p>
+
+
+
+        <div class="buttons">
+
+
+            <button id="addCartBtn">
+                🛒 Add to Cart
+            </button>
+
+
+            <button id="wishlistBtn">
+                ❤️ Wishlist
+            </button>
+
+
+            <button id="buyNowBtn">
+                ⚡ Buy Now
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+<!-- RELATED PRODUCTS -->
+
+<section class="related-products">
+
+
+<h2>
+Related Products
+</h2>
+
+
+<div id="relatedContainer">
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- REVIEWS -->
+
+<section class="reviews-section">
+
+
+<h2>
+Customer Reviews ⭐
+</h2>
+
+
+
+<div class="review-form">
+
+
+<input 
+type="text"
+id="reviewName"
+placeholder="Your Name">
+
+
+
+<select id="rating">
+
+
+<option value="5">
+⭐⭐⭐⭐⭐
+</option>
+
+
+<option value="4">
+⭐⭐⭐⭐
+</option>
+
+
+<option value="3">
+⭐⭐⭐
+</option>
+
+
+<option value="2">
+⭐⭐
+</option>
+
+
+<option value="1">
+⭐
+</option>
+
+
+</select>
+
+
+
+
+<textarea 
+id="reviewText"
+placeholder="Write your review">
+</textarea>
+
+
+
+
+<button onclick="addReview()">
+
+Submit Review
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+<div id="reviewsList">
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+<!-- JS FILES -->
+
+<script src="bestsellers.js"></script>
+
+<script src="newarrivals.js"></script>
+
+<script src="products.js"></script>
+
+<script src="product.js"></script>
+
+
+</body>
+
+
+</html>

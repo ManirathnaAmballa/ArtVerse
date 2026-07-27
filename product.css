@@ -1,0 +1,455 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
+body{
+
+    background:#f7f7f7;
+    padding:40px;
+
+}
+
+
+/* Main Product Section */
+
+.product-details{
+
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:70px;
+    padding:40px;
+
+}
+
+
+/* Product Image */
+
+.product-image{
+
+    width:400px;
+    height:600px;
+    background:white;
+    border-radius:20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+
+}
+
+
+.product-image img{
+
+    width:380px;
+    height:380px;
+    object-fit:contain;
+
+}
+
+
+
+/* Product Information */
+
+.product-info{
+
+    width:500px;
+
+}
+
+
+.product-info h1{
+
+    font-size:36px;
+    color:#222;
+    margin-bottom:15px;
+
+}
+
+
+.product-info h2{
+
+    color:#ff9800;
+    font-size:25px;
+    margin-bottom:15px;
+
+}
+
+
+.product-info p{
+
+    font-size:17px;
+    line-height:1.6;
+    color:#555;
+
+}
+
+
+/* Rating */
+
+.rating{
+
+    margin:20px 0;
+    font-size:25px;
+
+}
+
+
+
+/* Buttons */
+
+button{
+
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    background:#333;
+    color:white;
+    cursor:pointer;
+    margin:10px 5px 20px 0;
+    transition:0.3s;
+
+}
+
+
+button:hover{
+
+    background:#ff9800;
+
+}
+
+
+
+/* Reviews Section */
+
+.reviews-section{
+
+    margin-top:30px;
+    width:500px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+
+}
+
+
+.reviews-section h2{
+
+    text-align:center;
+    margin-bottom:20px;
+    color:#333;
+
+}
+
+
+
+/* Review Form */
+
+.review-form{
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+
+}
+
+
+.review-form input,
+.review-form select,
+.review-form textarea{
+
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+
+}
+
+
+.review-form textarea{
+
+    height:100px;
+    resize:none;
+
+}
+
+
+.review-form button{
+
+    width:150px;
+    background:#ff9800;
+    color:white;
+
+}
+
+
+.review-form button:hover{
+
+    background:#e68900;
+
+}
+
+
+
+/* Review Cards */
+
+#reviewsList{
+
+    margin-top:20px;
+
+}
+
+
+.review-card{
+
+    background:#fafafa;
+    padding:20px;
+    margin-top:15px;
+    border-radius:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+
+}
+
+
+.review-card h3{
+
+    color:#333;
+    margin-bottom:8px;
+
+}
+
+
+.review-card p{
+
+    margin:8px 0;
+    color:#555;
+
+}
+
+
+
+/* Mobile Responsive */
+
+@media(max-width:900px){
+
+    .product-details{
+
+        flex-direction:column;
+        align-items:center;
+
+    }
+
+
+    .product-info,
+    .reviews-section{
+
+        width:90%;
+
+    }
+
+
+    .product-image{
+
+        width:350px;
+        height:350px;
+
+    }
+
+
+    .product-image img{
+
+        width:280px;
+        height:280px;
+
+    }
+
+}
+/* Related Products */
+
+.related-products{
+
+    margin-top:60px;
+
+}
+
+.related-products h2{
+
+    margin-bottom:25px;
+    color:#333;
+
+}
+
+#relatedContainer{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+
+}
+
+.related-card{
+
+    background:white;
+    padding:15px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 4px 12px rgba(0,0,0,.1);
+    transition:.3s;
+
+}
+
+.related-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.related-card img{
+
+    width:180px;
+    height:180px;
+    object-fit:contain;
+
+}
+
+.related-card h3{
+
+    margin:10px 0;
+    font-size:18px;
+
+}
+
+.related-card p{
+
+    color:#ff9800;
+    font-weight:bold;
+
+}
+
+.related-card button{
+
+    margin-top:10px;
+
+}
+/* ================= RELATED PRODUCTS ================= */
+/* ================= RELATED PRODUCTS ================= */
+
+.related-products{
+
+    width:90%;
+    margin:60px auto;
+    padding:40px;
+    background:#f8f3ff;
+    border-radius:20px;
+
+}
+
+
+.related-products h2{
+
+    text-align:center;
+    font-size:32px;
+    color:#4a148c;
+    margin-bottom:35px;
+
+}
+
+
+
+#relatedContainer{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:25px;
+
+}
+
+
+
+.related-card{
+
+    background:linear-gradient(145deg,#ffffff,#f3e5f5);
+    border-radius:18px;
+    padding:20px;
+    text-align:center;
+
+    box-shadow:
+    0 8px 20px rgba(74,20,140,0.15);
+
+    transition:0.3s;
+
+}
+
+
+
+.related-card:hover{
+
+    transform:translateY(-10px);
+    box-shadow:
+    0 12px 25px rgba(74,20,140,0.3);
+
+}
+
+
+
+.related-card img{
+
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    border-radius:15px;
+    background:white;
+
+}
+
+
+
+.related-card h3{
+
+    color:#333;
+    font-size:18px;
+    margin:15px 0;
+
+}
+
+
+
+.related-card p{
+
+    color:#d81b60;
+    font-size:20px;
+    font-weight:bold;
+
+}
+
+
+
+.related-card button{
+
+    margin-top:10px;
+    padding:10px 22px;
+
+    background:#6a1b9a;
+    color:white;
+
+    border:none;
+    border-radius:25px;
+
+    cursor:pointer;
+    font-size:14px;
+
+}
+
+
+
+.related-card button:hover{
+
+    background:#d81b60;
+
+}

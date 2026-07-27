@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>ArtVerse Checkout</title>
+
+<link rel="stylesheet" href="checkout.css">
+
+</head>
+
+
+<body>
+<script>
+
+let loggedIn = localStorage.getItem("loggedIn");
+
+if(loggedIn !== "true"){
+
+    window.location.href = "login.html";
+
+}
+
+</script>
+
+<header>
+
+<div class="logo">
+🎨 ArtVerse
+</div>
+
+<h1>Checkout</h1>
+
+</header>
+
+
+
+
+<div class="checkout-container">
+
+
+
+<!-- LEFT SECTION -->
+
+<div class="checkout-left">
+
+
+
+<div class="card">
+
+<h2>📍 Delivery Address</h2>
+
+
+<input type="text" id="name" placeholder="Full Name">
+
+
+<input type="email" id="email" placeholder="Email Address">
+
+
+<input type="tel" id="mobile" placeholder="Mobile Number">
+
+
+<textarea id="address" placeholder="House No, Street, Area"></textarea>
+
+
+
+<div class="two">
+
+<input type="text" id="city" placeholder="City">
+
+<input type="text" id="state" placeholder="State">
+
+</div>
+
+
+<input type="number" id="pincode" placeholder="Pincode">
+
+
+</div>
+
+
+
+
+
+<div class="card">
+
+
+<h2>💳 Payment Method</h2>
+
+
+<label>
+
+<input type="radio" 
+name="payment"
+value="COD"
+onclick="paymentChange()">
+
+Cash On Delivery
+
+</label>
+
+
+<label>
+
+<input type="radio"
+name="payment"
+value="UPI"
+onclick="paymentChange()">
+
+UPI Payment
+
+</label>
+
+
+
+<label>
+
+<input type="radio"
+name="payment"
+value="CARD"
+onclick="paymentChange()">
+
+Credit / Debit Card
+
+</label>
+
+
+
+<div id="paymentBox"></div>
+
+
+
+</div>
+
+
+
+
+<button onclick="placeOrder()">
+
+Place Your Order
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- RIGHT SECTION -->
+
+
+<div class="checkout-right">
+
+
+<div class="summary card">
+
+
+<h2>🛒 Order Summary</h2>
+
+
+<div id="cartItems"></div>
+
+
+<hr>
+
+
+<div class="price-row">
+
+<span>Subtotal</span>
+
+<span>
+₹<span id="subtotal">0</span>
+</span>
+
+</div>
+
+
+
+<div class="price-row">
+
+<span>Delivery</span>
+
+<span>
+₹50
+</span>
+
+</div>
+
+
+
+
+<div class="total">
+
+Total :
+₹<span id="total">0</span>
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+
+
+
+<script src="checkout.js"></script>
+
+
+</body>
+
+
+</html>

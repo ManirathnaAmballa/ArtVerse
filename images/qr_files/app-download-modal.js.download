@@ -1,0 +1,22 @@
+const buttonClose = document.getElementById("buttonCloseApps");
+const appModal = document.querySelector('.modal-apps');
+const isClosed = !!JSON.parse(localStorage.getItem('isClosedApps'));
+const mobileLink = document.getElementById("mobileLink");
+
+var userAgent = typeof navigator !== "undefined" && navigator.userAgent || "";
+var platform = typeof navigator !== "undefined" && navigator.platform || "";
+var maxTouchPoints = typeof navigator !== "undefined" && navigator.maxTouchPoints || 1;
+var isIOS = /\b(iPad|iPhone|iPod)(?=;)/.test(userAgent) || platform === "MacIntel" && maxTouchPoints > 1;
+
+if (!!isIOS) {
+    mobileLink.href = "https://apps.apple.com/ua/app/me-qr-generator/id1601025694?l=ru&utm_source=me-qr.com&utm_medium=cpc";
+}
+
+if (!isClosed) {
+    appModal.classList.remove("d-none");
+}
+
+buttonClose.addEventListener("click", () => {
+    localStorage.setItem('isClosedApps', JSON.stringify(true));
+    appModal.classList.add("d-none");
+});

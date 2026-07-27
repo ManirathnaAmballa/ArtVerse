@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>ArtVerse Products</title>
+
+<link rel="stylesheet" href="products.css">
+
+</head>
+
+
+<body>
+
+
+<h1>🎨 ArtVerse Products</h1>
+
+
+
+<!-- SEARCH SECTION -->
+
+<div class="search-section">
+
+
+<input 
+type="text"
+id="searchInput"
+placeholder="Search products...">
+
+
+<button onclick="searchProducts()">
+🔍 Search
+</button>
+
+
+</div>
+
+
+
+
+
+<!-- FILTER SECTION -->
+
+
+<div class="filters">
+
+
+
+<select id="categoryFilter"
+onchange="applyFilters()">
+
+
+<option value="All">
+All Categories
+</option>
+
+
+<option value="Wall Art">
+Wall Art
+</option>
+
+
+<option value="Jewellery">
+Jewellery
+</option>
+
+
+<option value="Fashion">
+Fashion
+</option>
+
+
+<option value="Home Decor">
+Home Decor
+</option>
+
+
+<option value="Gift Items">
+Gift Items
+</option>
+
+
+</select>
+
+
+
+
+
+<input 
+type="number"
+id="minPrice"
+placeholder="Min Price"
+oninput="applyFilters()">
+
+
+
+<input 
+type="number"
+id="maxPrice"
+placeholder="Max Price"
+oninput="applyFilters()">
+
+
+
+
+
+<select id="sortFilter"
+onchange="applyFilters()">
+
+
+
+<option value="">
+Sort By
+</option>
+
+
+<option value="low">
+Price Low to High
+</option>
+
+
+<option value="high">
+Price High to Low
+</option>
+
+
+<option value="rating">
+Top Rated
+</option>
+
+
+
+</select>
+
+
+
+</div>
+
+
+
+
+
+<!-- PRODUCTS -->
+
+
+<div id="productsContainer"></div>
+
+
+
+
+
+<script src="products.js"></script>
+
+
+</body>
+
+</html>
